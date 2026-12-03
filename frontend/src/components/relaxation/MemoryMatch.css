@@ -1,0 +1,121 @@
+.memory-match-panel {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0.5rem 0;
+  text-align: center;
+}
+
+.memory-match-panel .mode-select {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1rem;
+}
+
+.memory-match-panel .mode-select button {
+  padding: 8px 16px;
+  border: 1.5px solid #ddd6fe;
+  background: #faf8ff;
+  color: #4c1d95;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.memory-match-panel .mode-select button.active {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: #ffffff;
+}
+
+.memory-match-panel .info-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.memory-match-panel .grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  justify-items: center;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.memory-match-panel .card {
+  width: 100%;
+  max-width: 82px;
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  background: transparent;
+  perspective: 800px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.memory-match-panel .card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.memory-match-panel .card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.memory-match-panel .card-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.memory-match-panel .card-back {
+  background: linear-gradient(135deg, #7c3aed, #a78bfa);
+  color: #ffffff;
+  font-size: 1.4rem;
+  border: 1.5px solid #ddd6fe;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.16);
+}
+
+.memory-match-panel .card-front {
+  background: #ffffff;
+  color: #1f2937;
+  font-size: 1.85rem;
+  border: 1.5px solid #ddd6fe;
+  transform: rotateY(180deg);
+}
+
+.memory-match-panel .card.matched .card-front {
+  opacity: 1;
+  background: #faf8ff;
+  border: 2px solid #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.14);
+}
+
+.memory-match-panel .exercise-actions {
+  margin-top: 1.25rem;
+  justify-content: center;
+}
+
+@media (max-width: 520px) {
+  .memory-match-panel .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

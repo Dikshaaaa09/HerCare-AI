@@ -1,0 +1,65 @@
+:root {
+  font-family: Inter, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #211b33;
+  background: #f7f3ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg: #f7f3ff;
+  --panel: rgba(255, 255, 255, 0.78);
+  --panel-strong: #ffffff;
+  --primary: #7a5ce7;
+  --primary-soft: #efe9ff;
+  --primary-deep: #5b42c8;
+  --secondary: #f7d5df;
+  --text: #241e39;
+  --muted: #635d78;
+  --line: rgba(122, 92, 231, 0.12);
+  --success: #1aa67a;
+  --danger: #d75a77;
+  --shadow: 0 22px 55px rgba(104, 78, 167, 0.14);
+  --shadow-soft: 0 14px 30px rgba(109, 88, 174, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top right, rgba(247, 213, 223, 0.7), transparent 25%),
+    radial-gradient(circle at left, rgba(181, 160, 255, 0.24), transparent 20%),
+    var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+#root {
+  min-height: 100vh;
+}
